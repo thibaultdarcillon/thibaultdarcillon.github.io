@@ -58,27 +58,19 @@ I received my PhD in Economics from Université Paris I Panthéon-Sorbonne in 20
 
 ## Research interests
 
-My research lies at the intersection of comparative political economy, institutional economics, and applied economics. I study the transformations of contemporary capitalist economies, their institutional and political determinants, and their implications for labour markets, income inequality, and political cleavages.
+My research focuses on the transformations of contemporary capitalist economies from a comparative political economy perspective. I examine the political and institutional factors driving these transformations and their consequences for labour markets, income inequality, and political cleavages. My work combines institutional and econometric analysis, using cross-country, firm-level, and individual survey data. My work is organised around three main research areas. 
 
-My research combines institutional analysis with empirical methods, drawing on cross-country comparisons, firm-level data, and individual survey data.
-
-My work is organised around three main research areas:
-
-### Political economy of finance and institutional change
+### <i class="fas fa-landmark research-icon"></i> Political economy of finance and institutional change
 
 I examine the political and institutional determinants of financial liberalisation and corporate governance reforms in OECD countries. Drawing on the literature on varieties of capitalism, I investigate how changes in financial systems emerge from the interactions between economic interests, political actors, and existing institutional arrangements.
 
-### Financial systems, labour markets, and income inequality
+### <i class="fas fa-chart-line research-icon"></i> Financial systems, labour markets, and income inequality
 
-My research focuses on the implications of financialisation and changing corporate governance structures for employment, job quality, workers’ bargaining power, and income distribution.
+My research focuses on the implications of financialisation and changing corporate governance structures for employment, job quality, workers’ bargaining power, and income distribution. Combining macroeconomic and microeconomic perspectives, I explore how financial institutions, ownership structures, and shareholder interests shape employment relations and contribute to economic inequality. My recent work extends this perspective to the regulation of platform capitalism in Europe.
 
-Combining macroeconomic and microeconomic perspectives, I explore how financial institutions, ownership structures, and shareholder interests shape employment relations and contribute to economic inequality. My recent work extends this perspective to the regulation of platform capitalism in Europe.
+### <i class="fas fa-users research-icon"></i> Inequality, political cleavages, and policy preferences
 
-### Inequality, political cleavages, and policy preferences
-
-My more recent research explores how economic inequalities and institutional transformations shape political preferences and electoral behaviour.
-
-I investigate the evolution of preferences towards redistribution, taxation, economic openness, and environmental protection across socioeconomic groups. I am also interested in the formation and transformation of social blocs, the relationship between voters’ preferences and party positions, and the implications of these dynamics for contemporary capitalism.
+My more recent research explores how economic inequalities and institutional transformations shape political preferences and electoral behaviour. I investigate the evolution of preferences towards redistribution, taxation, economic openness, and environmental protection across socioeconomic groups. I am also interested in the formation and transformation of social blocs, the relationship between voters’ preferences and party positions, and the implications of these dynamics for contemporary capitalism.
 
 <p class="home-navigation">
     <a class="home-link" href="{{ '/research/' | relative_url }}">
