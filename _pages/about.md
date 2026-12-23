@@ -32,8 +32,8 @@ author_profile: true
     content: "→";
 }
 
-.home-navigation {
-    text-align: left !important;
+.page__content .home-navigation {
+    text-align: right !important;
     margin-top: 0.8em;
     margin-bottom: 1.8em;
 }
@@ -52,9 +52,7 @@ author_profile: true
 
 ## About me
 
-I am an **Associate Professor of Economics** (*Maître de conférences HDR*) at [Université Paris VIII (Vincennes – Saint-Denis)](https://www.univ-paris8.fr/) and a research affiliate at the [Laboratoire d'Économie Dionysien](https://sites.google.com/site/up8led/home) (LED, UR 3391).
-
-I received my PhD in Economics from Université Paris I Panthéon-Sorbonne in 2013 and my accreditation to supervise research (*Habilitation à diriger des recherches*, HDR) from Université de Paris in 2021.
+I am an **Associate Professor of Economics** (*Maître de conférences HDR*) at [Université Paris VIII Vincennes – Saint-Denis](https://www.univ-paris8.fr/) and a research affiliate at the [Laboratoire d'Économie Dionysien](https://sites.google.com/site/up8led/home) (LED, UR 3391). I received my PhD in Economics from Université Paris I Panthéon-Sorbonne in 2013 and my accreditation to supervise research (*Habilitation à diriger des recherches*, HDR) from Université de Paris in 2021.
 
 ## Research interests
 
@@ -112,9 +110,7 @@ My main teaching areas include:
 
 ## PhD supervision
 
-I currently supervise or co-supervise four PhD students in economics and political science at Université Paris VIII, Université Sorbonne Paris Nord, and the University of Tübingen (Germany).
-
-Their research projects cover a range of topics in comparative political economy, including financialisation and labour relations, inclusive economic development, electoral dynamics and political cleavages, and dependent capitalism.
+I currently supervise or co-supervise four PhD students in economics and political science at Université Paris VIII, Université Sorbonne Paris Nord, and the University of Tübingen (Germany). Their research projects cover a range of topics in comparative political economy, including financialisation and labour relations, inclusive economic development, electoral dynamics and political cleavages, and dependent capitalism.
 
 <p class="home-navigation">
     <a class="home-link" href="{{ '/phd/' | relative_url }}">
