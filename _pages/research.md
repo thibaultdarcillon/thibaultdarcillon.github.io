@@ -7,16 +7,23 @@ author_profile: true
 
 ## Work in Progress
 - Darcillon, Thibault & Blanca Lozano (2027), "The Structural Limits of Supranational Regulation: Platform Capitalism and the Wage Relation in Ireland and Spain (1970--2026)", conditionally accepted for publication in *Socio-Economic Review*
+
 - "The Political Economy of Environmental Protection" [submitted]
+
 - "The Evolution of Social Blocs in Iceland: A Latent Class Analysis" (with Léo <span class="smallcaps">Malherbe</span>) [submitted]
+
 - "Ownership Concentration and Executive Compensation : The Role of Institutional Investors. Evidence for Canada and the US, 2011--2024" (with Yasmine <span class="smallcaps">Mohamed</span>)
+
 - "Job Quality and Capital Ownership Structure: Evidence from Establishment-Level Data in France, 2005-2023" (with Yasmine <span class="smallcaps">Mohamed</span>) 
+
 - "Political Involvement and Formation of Taxation Preferences" (with Bilal <span class="smallcaps">El Rafhi</span>)
 
 
 ### Refereed Journal Articles  
 - Darcillon, Thibault & Yasmine Mohamed (2027), "La qualité de l'emploi dans les pays de l'OCDE : Construction d'un indicateur synthétique multidimensionnel (1993--2024)", *Relations Industrielles / Industrial Relations*, forthcoming [Article]
+
 - Darcillon, Thibault, Paul Lagneau-Ymonet, Jaime Montana & Bénédicte Reynaud (2026), "Job Destruction, Workforce Characteristics and Economic Performance: Evidence from Firm-Level Data in France, 2003-2018", *Revue Economique*, 77(2) [[Article](https://shs.cairn.info/revue-economique-2026-2-page-199?lang=en)]
+
 - Darcillon, Thibault (2026), "The Effect of Financial Deregulation on Effective Tax Rates: Evidence for 17 OECD countries (1973-2022) and the United States (1913-2019)", *Applied Economics*, 58(39) [[Article](https://www.tandfonline.com/doi/full/10.1080/00036846.2025.2536878)][[Blog](https://aoc.media/analyse/2024/12/03/liberalisation-financiere-et-niveaux-de-taxation/)]
 - Amable, Bruno & Thibault Darcillon (2025), "Brahmin left *versus* merchant right? Political support and policy preferences in Western democraties", *Revue de la Régulation*, 38 [[Article](https://journals.openedition.org/regulation/25121)] [[Working Paper](https://archive-ouverte.unige.ch/unige:159102)][[Supplementary Appendix](https://www.dropbox.com/scl/fi/uhymt83ax5sdistx59tym/supplementary_appendix.pdf?rlkey=dabluq4lphftyihug3ctte8jx&e=1&st=eagzt7ie&dl=0)]
 - Darcillon, Thibault & Bilal El Rafhi (2024), "The Evolution of Affluent Support for Redistribution in Germany in the Context of Rising Inequalities", *European Journal of Political Economy*, 85 [[Article](https://www.sciencedirect.com/science/article/pii/S0176268024001162)]
