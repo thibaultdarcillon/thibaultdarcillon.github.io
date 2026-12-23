@@ -179,28 +179,25 @@ body {
 }
 
 
-/* =========================================
-   Text alignment
-   ========================================= */
-
-.page__content p {
-    text-align: justify;
-}
-
-.home-contact,
-.home-contact p {
-    text-align: left;
-}
-
-@media (max-width: 600px) {
-    .page__content p {
-        text-align: left;
-    }
-}
-
 .research-icon {
     color: #22427C;
     margin-right: 8px;
     width: 1.2em;
     text-align: center;
+}
+
+/* =========================================
+   Text alignment
+   ========================================= */
+
+.page__content p {
+    text-align: justify !important;
+}
+
+/* Keep navigation and contact details left-aligned */
+
+.page__content .home-navigation,
+.page__content .home-contact,
+.page__content .home-contact p {
+    text-align: left !important;
 }
