@@ -21,7 +21,7 @@ author_profile: true
 
 - **Achille <span class="smallcaps">Suty</span>**  
  PhD in Economics, Université Sorbonne Paris Nord / CEPN  
- Topic: *Les causes du populisme : une approche d’économie politique*   
+ Topic: *Dynamiques électorales, clivages politiques et mutations du capitalisme*   
  *Co-supervisor:* J.-M. <span class="smallcaps">Courtault</span>   
  Since 2023
 
