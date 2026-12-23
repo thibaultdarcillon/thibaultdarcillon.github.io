@@ -33,14 +33,14 @@ author_profile: true
 }
 </style>
 
-[ Work in Progress ](#work-in-progress){: .btn .btn--inverse}
-[ Forthcoming Articles ](#forthcoming-articles){: .btn .btn--inverse}
-[ Journal Articles ](#publications-in-peer-reviewed-journals){: .btn .btn--inverse}
-[ Book Chapters ](#book-chapters){: .btn .btn--inverse}
-[ Book Reviews ](#book-reviews){: .btn .btn--inverse}
-[ Other Publications ](#other-publications){: .btn .btn--inverse}
+[ Work in Progress (5) ](#work-in-progress){: .btn .btn--inverse}
+[ Forthcoming Articles (2) ](#forthcoming-articles){: .btn .btn--inverse}
+[ Journal Articles (15) ](#publications-in-peer-reviewed-journals){: .btn .btn--inverse}
+[ Book Chapters (2) ](#book-chapters){: .btn .btn--inverse}
+[ Book Reviews (3) ](#book-reviews){: .btn .btn--inverse}
+[ Other Publications (1) ](#other-publications){: .btn .btn--inverse}
 
-## Work in Progress
+## Work in Progress (5) {#work-in-progress}
 
 **The Political Economy of Environmental Protection**  
 *Submitted*
@@ -92,7 +92,7 @@ With Bilal El Rafhi
 
 ---
 
-## Forthcoming Articles
+## Forthcoming Articles (2) {#forthcoming-articles}
 
 **The Structural Limits of Supranational Regulation: Platform Capitalism and the Wage Relation in Ireland and Spain (1970–2026)**  
 With Blanca Lozano (2027)  
@@ -104,7 +104,7 @@ With Yasmine Mohamed (2027)
 
 ---
 
-## Publications in Peer-Reviewed Journals
+## Publications in Peer-Reviewed Journals (15) {#publications-in-peer-reviewed-journals}
 
 **Job Destruction, Workforce Characteristics and Economic Performance: Evidence from Firm-Level Data in France, 2003–2018**  
 With Paul Lagneau-Ymonet, Jaime Montana and Bénédicte Reynaud (2026)  
@@ -117,7 +117,7 @@ With Paul Lagneau-Ymonet, Jaime Montana and Bénédicte Reynaud (2026)
 [Article](https://www.tandfonline.com/doi/full/10.1080/00036846.2025.2536878) |
 [Blog](https://aoc.media/analyse/2024/12/03/liberalisation-financiere-et-niveaux-de-taxation/)
 
-**Brahmin Left versus Merchant Right? Political Support and Policy Preferences in Western Democracies**  
+**Brahmin Left versus Merchant Right&nbsp;? Political Support and Policy Preferences in Western Democracies**  
 With Bruno Amable (2025)  
 *Revue de la Régulation*, 38  
 [Article](https://journals.openedition.org/regulation/25121) |
@@ -157,13 +157,13 @@ With Antoine Rebérioux (2020)
 *Actes de Recherche en Sciences Sociales*, 229, 72–85  
 [Article](https://shs.cairn.info/revue-actes-de-la-recherche-en-sciences-sociales-2019-4-page-72?lang=fr)
 
-**Labor-Market Volatility and Financial Development in the Advanced OECD Countries: Does Labor Market Regulation Matter?**  
+**Labor-Market Volatility and Financial Development in the Advanced OECD Countries: Does Labor Market Regulation Matter&nbsp;?**  
 2016  
 *Comparative Economic Studies*, 58(2), 254–278  
 [Article](https://link.springer.com/article/10.1057/ces.2016.2) |
 [Working Paper](ftp://mse.univ-paris1.fr/pub/mse/CES2013/13070.pdf)
 
-**Do Interactions between Finance and Labour Market Institutions Affect the Income Distribution?**  
+**Do Interactions between Finance and Labour Market Institutions Affect the Income Distribution&nbsp;?**  
 2016  
 *LABOUR: Review of Labour Economics and Industrial Relations*, 30(3), 235–257  
 [Article](https://onlinelibrary.wiley.com/doi/abs/10.1111/labr.12070) |
@@ -175,7 +175,7 @@ With Antoine Rebérioux (2020)
 [Article](https://www.cambridge.org/core/journals/business-and-politics/article/abs/corporate-governance-reforms-and-political-partisanship-an-empirical-analysis-in-16-oecd-countries/25768BC379C94D8EF804AC056457A297) |
 [Working Paper](ftp://mse.univ-paris1.fr/pub/mse/CES2011/11063.pdf)
 
-**How Does Finance Affect Labor Market Institutions? An Empirical Analysis in 16 OECD Countries**  
+**How Does Finance Affect Labor Market Institutions&nbsp;? An Empirical Analysis in 16 OECD Countries**  
 2015  
 *Socio-Economic Review*, 13(3), 477–504  
 [Article](https://academic.oup.com/ser/article-abstract/13/3/477/1666050?redirectedFrom=fulltext)
@@ -192,7 +192,7 @@ With Karim Azizi (2014)
 
 ---
 
-## Book Chapters
+## Book Chapters (2) {#book-chapters}
 
 **Finance, Risk, and Inequality**  
 2022  
@@ -209,9 +209,9 @@ Presses universitaires de Louvain, 390 p., *Cahier du CIRTES*, hors série no. 7
 
 ---
 
-## Book Reviews
+## Book Reviews (3) {#book-reviews}
 
-**De la diffusion des idées à l'adoption de réformes néolibérales : la France fait-elle vraiment exception ?**  
+**De la diffusion des idées à l'adoption de réformes néolibérales : la France fait-elle vraiment exception&nbsp;?**  
 2023  
 *Revue Française de Socio-Économie*, 31(2), 271–278  
 [Article](https://shs.cairn.info/revue-francaise-de-socio-economie-2023-2-page-271?lang=fr)
@@ -229,7 +229,7 @@ Review of Cédric Durand, *Techno-féodalisme. Critique de l'économie numériqu
 
 ---
 
-## Other Publications
+## Other Publications (1) {#other-publications}
 
 **Économie politique de la libéralisation financière. Les réformes de dérégulation financière et de *corporate governance* dans les pays de l'OCDE**  
 2013  
