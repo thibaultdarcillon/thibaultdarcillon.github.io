@@ -18,21 +18,23 @@ My research combines institutional analysis with empirical methods, drawing on c
 
 My work is organised around three main research areas:
 
-### 1. The political economy of finance and institutional change
+### Political economy of finance and institutional change
 
 I examine the political and institutional determinants of financial liberalisation and corporate governance reforms in OECD countries. Drawing on the literature on varieties of capitalism, I investigate how changes in financial systems emerge from the interactions between economic interests, political actors, and existing institutional arrangements.
 
-### 2. Financial systems, labour markets, and income inequality
+### Financial systems, labour markets, and income inequality
 
-A major part of my research focuses on the implications of financialisation and changing corporate governance structures for employment, job quality, workers’ bargaining power, and income distribution.
+My research focuses on the implications of financialisation and changing corporate governance structures for employment, job quality, workers’ bargaining power, and income distribution.
 
 Combining macroeconomic and microeconomic perspectives, I explore how financial institutions, ownership structures, and shareholder interests shape employment relations and contribute to economic inequality. My recent work extends this perspective to the regulation of platform capitalism in Europe.
 
-### 3. Inequality, political cleavages, and policy preferences
+### Inequality, political cleavages, and policy preferences
 
 My more recent research explores how economic inequalities and institutional transformations shape political preferences and electoral behaviour.
 
 I investigate the evolution of preferences towards redistribution, taxation, economic openness, and environmental protection across socioeconomic groups. I am also interested in the formation and transformation of social blocs, the relationship between voters’ preferences and party positions, and the implications of these dynamics for contemporary capitalism.
+
+[ Publications and ongoing research ](/research/){: .btn .btn--inverse}
 
 ## Academic responsibilities
 
@@ -46,6 +48,8 @@ I previously served as Director of the undergraduate programme in Economics and 
 
 I am also a co-organiser of the [Political Economy of Institutional Change](https://www.parisschoolofeconomics.eu/evenements/economie-politique-du-changement-institutionnel-epci/) seminar at Université Paris I Panthéon-Sorbonne / Paris School of Economics.
 
+[ Curriculum Vitae ](/cv/){: .btn .btn--inverse}
+
 ## Teaching
 
 My main teaching areas include:
@@ -53,6 +57,8 @@ My main teaching areas include:
 - Introduction to Economics
 - Economic Policy, with a particular focus on economic inequality
 - Institutional Economics
+
+[ Courses and teaching materials ](/teaching/){: .btn .btn--inverse}
 
 ## Contact
 
