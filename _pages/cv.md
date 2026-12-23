@@ -204,7 +204,7 @@ author_profile: true
 </div>
 
 <div class="cv-entry">
-    <div class="cv-date">2020–present</div>
+    <div class="cv-date">2020–2026</div>
     <div>
         <div class="cv-position">Director of the L.AS–PASS Programme</div>
     </div>
