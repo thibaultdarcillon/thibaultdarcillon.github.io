@@ -4,8 +4,9 @@
 /*
  * This file controls what is imported from /_sass
  *
- * Note that the files are processed in the order they are imported, so they are partly
-   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ * Note that the files are processed in the order they are imported,
+ * so they are partly sorted by the dependencies.
+ * The first two lines of the file are required by Jekyll.
  */
 
 @import
@@ -42,21 +43,157 @@
     "vendor/font-awesome/brands"
 ;
 
+/* =========================================
+   Colour palette
+   ========================================= */
+
+$academic-blue: #22427C;
+$academic-blue-dark: #17365D;
+$academic-blue-light: #B5C5D5;
+
+
+/* =========================================
+   General typography
+   ========================================= */
+
+body {
+    font-size: 16px;
+}
+
 .smallcaps {
-  font-variant: small-caps;
-  letter-spacing: 0.04em;
+    font-variant: small-caps;
+    letter-spacing: 0.04em;
+}
+
+
+/* =========================================
+   Page titles and headings
+   ========================================= */
+
+.page__title {
+    color: $academic-blue;
 }
 
 .page__content h2 {
-  font-size: 1.1em;
-  font-weight: 600;   /* valeur actuelle ≈ 1.6–1.8em */
+    font-size: 1.1em;
+    font-weight: 600;
+    color: $academic-blue;
 }
 
 .page__content h3 {
-  font-size: 1.0em;
-  font-weight: 600;
+    font-size: 1.0em;
+    font-weight: 600;
 }
 
-body {
-  font-size: 16px; /* La taille standard est souvent 16px ou 18px */
+
+/* =========================================
+   Hyperlinks
+   ========================================= */
+
+.page__content a:not(.btn),
+.page__content a:not(.btn):visited {
+    color: $academic-blue;
+}
+
+.page__content a:not(.btn):hover {
+    color: $academic-blue-dark;
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   Author profile and sidebar
+   ========================================= */
+
+.author__urls a,
+.author__urls a:visited {
+    color: $academic-blue;
+}
+
+.author__urls a:hover {
+    color: $academic-blue-dark;
+}
+
+.author__name a,
+.author__name a:visited {
+    color: $academic-blue;
+}
+
+
+/* =========================================
+   Home page navigation links
+   ========================================= */
+
+.page__content .home-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    color: $academic-blue;
+    font-size: 0.9em;
+    font-weight: 500;
+
+    text-decoration: none !important;
+    border-bottom: 1px solid $academic-blue-light;
+
+    padding-bottom: 3px;
+
+    transition: color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.page__content .home-link:hover {
+    color: $academic-blue-dark;
+    text-decoration: none !important;
+    border-bottom-color: $academic-blue-dark;
+}
+
+.home-link::after {
+    content: "→";
+}
+
+.home-navigation {
+    text-align: left !important;
+    margin-top: 0.8em;
+    margin-bottom: 1.8em;
+}
+
+
+/* =========================================
+   Research abstracts
+   ========================================= */
+
+.page__content .research-abstract summary {
+    color: $academic-blue;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.page__content .research-abstract summary:hover {
+    color: $academic-blue-dark;
+}
+
+.page__content .research-abstract[open] {
+    border-left: 3px solid $academic-blue;
+}
+
+
+/* =========================================
+   Text alignment
+   ========================================= */
+
+.page__content p {
+    text-align: justify;
+}
+
+.home-contact,
+.home-contact p {
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .page__content p {
+        text-align: left;
+    }
 }
