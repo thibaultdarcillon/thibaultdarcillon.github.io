@@ -62,7 +62,7 @@ My research focuses on the transformations of contemporary capitalist economies 
 
 ### <i class="fas fa-landmark research-icon"></i> Political economy of finance and institutional change
 
-I examine the political and institutional determinants of financial liberalisation and corporate governance reforms in OECD countries. Drawing on the literature on varieties of capitalism, I investigate how changes in financial systems emerge from the interactions between economic interests, political actors, and existing institutional arrangements.
+I examine the political and institutional determinants of financial liberalisation and corporate governance reforms in OECD countries. Within the broader framework of comparative capitalism, I analyse how the interactions between economic interests, political actors, and institutional arrangements shape the evolution of financial systems.
 
 ### <i class="fas fa-chart-line research-icon"></i> Financial systems, labour markets, and income inequality
 
@@ -107,6 +107,18 @@ My main teaching areas include:
 <p class="home-navigation">
     <a class="home-link" href="{{ '/teaching/' | relative_url }}">
         View courses and teaching materials
+    </a>
+</p>
+
+## PhD supervision
+
+I currently supervise or co-supervise four PhD students in economics and political science at Université Paris VIII, Université Sorbonne Paris Nord, and the University of Tübingen (Germany).
+
+Their research projects cover a range of topics in comparative political economy, including financialisation and labour relations, inclusive economic development, electoral dynamics and political cleavages, and dependent capitalism.
+
+<p class="home-navigation">
+    <a class="home-link" href="{{ '/phd/' | relative_url }}">
+        View current PhD students and research projects
     </a>
 </p>
 
