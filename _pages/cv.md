@@ -199,7 +199,7 @@ author_profile: true
 <div class="cv-entry">
     <div class="cv-date">2021–present</div>
     <div>
-        <div class="cv-position">Member of the LED Laboratory Council</div>
+        <div class="cv-position">Member of the LED Research Centre Council, since 2021.</div>
     </div>
 </div>
 
@@ -237,7 +237,7 @@ author_profile: true
 <div class="cv-entry">
     <div class="cv-date">2017–present</div>
     <div>
-        <div class="cv-position">Elected Member of the Departmental Advisory Committee</div>
+        <div class="cv-position">Elected Member of the Academic Recruitment Review Committee</div>
         <div class="cv-details"><i>Comité consultatif</i></div>
     </div>
 </div>

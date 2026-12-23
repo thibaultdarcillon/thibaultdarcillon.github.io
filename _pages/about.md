@@ -81,8 +81,8 @@ My more recent research explores how economic inequalities and institutional tra
 At Université Paris VIII, I currently serve as:
 
 - Programme Director of the Banking and Insurance track, second year of the Master's degree in Money, Banking, Finance and Insurance (MBFA), since 2026.
-- Member of the Departmental Advisory Committee (*comité consultatif*), since 2017.
-- Member of the LED Laboratory Council, since 2021.
+- Member of the Academic Recruitment Review Committee (*comité consultatif*), since 2017.
+- Member of the LED Research Centre Council, since 2021.
 
 I previously served as Director of the undergraduate programme in Economics and Management (*Licence Économie-Gestion*) from 2018 to 2026.
 
