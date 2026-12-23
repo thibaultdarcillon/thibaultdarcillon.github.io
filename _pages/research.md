@@ -5,71 +5,233 @@ permalink: /research/
 author_profile: true
 ---
 
+<style>
+.research-abstract {
+    margin-top: 0.5em;
+    margin-bottom: 1.2em;
+}
+
+.research-abstract summary {
+    cursor: pointer;
+    color: #2c5282;
+    font-weight: 500;
+    font-size: 0.9em;
+}
+
+.research-abstract[open] {
+    background-color: #f7f8fa;
+    padding: 12px 16px;
+    border-left: 3px solid #2c5282;
+    border-radius: 3px;
+}
+
+.research-abstract p {
+    font-size: 0.9em;
+    line-height: 1.6;
+    margin-top: 0.8em;
+    text-align: justify;
+}
+</style>
+
+[ Work in Progress ](#work-in-progress){: .btn .btn--inverse}
+[ Forthcoming Articles ](#forthcoming-articles){: .btn .btn--inverse}
+[ Journal Articles ](#publications-in-peer-reviewed-journals){: .btn .btn--inverse}
+[ Book Chapters ](#book-chapters){: .btn .btn--inverse}
+[ Book Reviews ](#book-reviews){: .btn .btn--inverse}
+[ Other Publications ](#other-publications){: .btn .btn--inverse}
+
 ## Work in Progress
-- Darcillon, Thibault & Blanca Lozano (2027), "The Structural Limits of Supranational Regulation: Platform Capitalism and the Wage Relation in Ireland and Spain (1970--2026)", conditionally accepted for publication in *Socio-Economic Review*
 
-- "The Political Economy of Environmental Protection" [submitted]
+**The Political Economy of Environmental Protection**  
+*Submitted*
 
-- "The Evolution of Social Blocs in Iceland: A Latent Class Analysis" (with Léo <span class="smallcaps">Malherbe</span>) [submitted]
+<details class="research-abstract" markdown="1">
+<summary>Abstract</summary>
 
-- "Ownership Concentration and Executive Compensation : The Role of Institutional Investors. Evidence for Canada and the US, 2011--2024" (with Yasmine <span class="smallcaps">Mohamed</span>)
+Environmental protection involves trade-offs between ecological objectives, economic growth, and the distribution of policy costs. This paper examines how environmental preferences differ across income groups and how these differences have evolved over time. Using repeated cross-sectional data from the International Social Survey Programme (1993–2020) and the World Values Survey (1995–2022) across OECD countries, we distinguish between attitudes toward the environment–growth relationship and willingness to bear the costs of environmental protection. The results show that individuals in the top 10% of the income distribution are more likely than those in the bottom 50% to prioritize environmental protection over economic growth and to accept higher prices, taxes, and other individual sacrifices. However, higher-income individuals are less likely to perceive economic growth as environmentally harmful and express less support for government pollution reduction without personal financial costs. Educational attainment is positively associated with environmental support across income groups, while political orientation shapes preferences over specific policy instruments. Despite these cross-sectional differences, the dynamic analysis reveals a relative decline in environmental priority among higher-income individuals, alongside less systematic evidence of declining willingness to bear environmental costs. Overall, the results highlight the central importance of distributional considerations for the ecological transition.
 
-- "Job Quality and Capital Ownership Structure: Evidence from Establishment-Level Data in France, 2005-2023" (with Yasmine <span class="smallcaps">Mohamed</span>) 
+</details>
 
-- "Political Involvement and Formation of Taxation Preferences" (with Bilal <span class="smallcaps">El Rafhi</span>)
+**The Evolution of Social Blocs in Iceland: A Latent Class Analysis**  
+With Léo Malherbe  
+*Submitted*
 
+<details class="research-abstract" markdown="1">
+<summary>Abstract</summary>
 
-### Refereed Journal Articles  
-- Darcillon, Thibault & Yasmine Mohamed (2027), "La qualité de l'emploi dans les pays de l'OCDE : Construction d'un indicateur synthétique multidimensionnel (1993--2024)", *Relations Industrielles / Industrial Relations*, forthcoming [Article]
+Drawing on the neorealist political economy of Amable and Palombarini, this paper examines the socio-political groups that supported Icelandic governments between 1999 and 2021. Applying Latent Class Analysis to policy expectations in eight waves of the Icelandic National Election Study, we identify three groups (market-liberal, progressive-cosmopolitan and progressive-protectionist) structured by two cleavages: redistribution and openness. Behind a rapid turnover of coalitions, the dominant social bloc remained anchored in the market-liberal group, whose ally alternated between the two progressive groups. Its alliance with the protectionist group, built on a compromise between trade openness and agricultural protection and on shared euroscepticism, proved the most durable, whereas no coalition including the cosmopolitan group survived the following election. Post-crisis instability thus reflects not the dissolution of the dominant bloc but the growing difficulty of reconciling the diverging expectations of its components, which established parties struggled to address, opening space for new parties.
 
-- Darcillon, Thibault, Paul Lagneau-Ymonet, Jaime Montana & Bénédicte Reynaud (2026), "Job Destruction, Workforce Characteristics and Economic Performance: Evidence from Firm-Level Data in France, 2003-2018", *Revue Economique*, 77(2) [[Article](https://shs.cairn.info/revue-economique-2026-2-page-199?lang=en)]
+*Keywords:* Political economy; Social conflict; Institutional change; Political parties; Preferences.
 
-- Darcillon, Thibault (2026), "The Effect of Financial Deregulation on Effective Tax Rates: Evidence for 17 OECD countries (1973-2022) and the United States (1913-2019)", *Applied Economics*, 58(39) [[Article](https://www.tandfonline.com/doi/full/10.1080/00036846.2025.2536878)][[Blog](https://aoc.media/analyse/2024/12/03/liberalisation-financiere-et-niveaux-de-taxation/)]
+*JEL Classification:* P16, D72, D74.
 
-- Amable, Bruno & Thibault Darcillon (2025), "Brahmin left *versus* merchant right? Political support and policy preferences in Western democraties", *Revue de la Régulation*, 38 [[Article](https://journals.openedition.org/regulation/25121)] [[Working Paper](https://archive-ouverte.unige.ch/unige:159102)][[Supplementary Appendix](https://www.dropbox.com/scl/fi/uhymt83ax5sdistx59tym/supplementary_appendix.pdf?rlkey=dabluq4lphftyihug3ctte8jx&e=1&st=eagzt7ie&dl=0)]
+</details>
 
-- Darcillon, Thibault & Bilal El Rafhi (2024), "The Evolution of Affluent Support for Redistribution in Germany in the Context of Rising Inequalities", *European Journal of Political Economy*, 85 [[Article](https://www.sciencedirect.com/science/article/pii/S0176268024001162)]
+**Ownership Concentration and Executive Compensation: The Role of Institutional Investors. Evidence for Canada and the US, 2011–2024**  
+With Yasmine Mohamed
 
-- Darcillon, Thibault & Yasmine Mohamed (2024), "Job Quality and Institutional Investors: Evidence in 17 OECD Countries, 1990-2017", *European Journal of Industrial Relations*, 31(4): 487-514 [[Article](https://journals.sagepub.com/eprint/J3FG22XJGUZJW5HSYAXS/full)]
+<details class="research-abstract" markdown="1">
+<summary>Abstract</summary>
 
-- Darcillon, Thibault & Yasmine Mohamed (2023) "Union Bargaining Power and Institutional Investors: Evidence from 21 OECD countries, 1980-2017", *ILR Review*, 76(5), 864-889 [[Article](https://journals.sagepub.com/doi/10.1177/00197939231181586)] [[Blog](https://futuresofwork.co.uk/2024/04/29/how-the-rising-influence-of-institutional-investors-undermines-the-bargaining-power-of-trade-unions/)]
+This article examines how ownership concentration affects the level, dispersion and composition of executive compensation, with particular attention to the identity of the largest shareholder and the institutional environment in which firms operate. Using data from NRG Metrics on listed firms in the United States and Canada over 2011–2024, we implement a matched stacked difference-in-differences design based on annual increases in the combined ownership stake of the five largest shareholders. Following an ownership concentration shock, executive and CEO compensation gradually decline in firms whose largest shareholder is an institutional investor relative to those with a non-institutional investor. Compensation dispersion also declines, while the share of fixed compensation increases. These findings are consistent with stronger shareholder monitoring and a reduced reliance on performance-based compensation, although the results for stock-based and equity-based compensation are less conclusive. We find differences between the United States and Canada, particularly for total executive compensation and the share of fixed compensation. Differences in initial corporate ownership structures alone do not account for these contrasting results. Our findings highlight the importance of shareholder identity in understanding compensation practices and suggest that institutional differences may shape the monitoring role of institutional investors even within the same model of capitalism.
 
-- Amable, Bruno & Thibault Darcillon (2022) "The Brahmin Left, the Merchant Right, and the *Bloc Bourgeois*", *Review of International Political Economy*, 29(4): 1342-1367 [[Article](https://www.tandfonline.com/doi/full/10.1080/09692290.2021.1913440)] [[Working Paper](https://archive-ouverte.unige.ch/unige:132236)][[Blog](https://marxistsociology.org/2022/10/the-brahmin-left-the-merchant-right-and-the-bloc-bourgeois/)]
+</details>
 
-- Darcillon, Thibault & Antoine Rebérioux (2020), "Gouvernance d'entreprise : 40 ans d'évolution", *Revue d'économie financière*,  1(37), 173-185 [[Article](https://shs.cairn.info/revue-d-economie-financiere-2020-1-page-173?lang=fr&contenu=article)]
+**Job Quality and Capital Ownership Structure: Evidence from Establishment-Level Data in France, 2005–2023**  
+With Yasmine Mohamed
 
-- Darcillon, Thibault (2019), "Finance et inégalités. Une approche d'économie politique", *Actes de Recherche en Sciences Sociales*, 229, 72-85 [[Article](https://shs.cairn.info/revue-actes-de-la-recherche-en-sciences-sociales-2019-4-page-72?lang=fr)]
+<details class="research-abstract" markdown="1">
+<summary>Abstract</summary>
 
-- Darcillon, Thibault (2016) "Labor-Market Volatility and Financial Development in the Advanced OECD Countries: Does Labor Market Regulation Matter?", *Comparative Economic Studies*, 58(2), 254-278 [[Article](https://link.springer.com/article/10.1057/ces.2016.2)][[Working Paper](ftp://mse.univ-paris1.fr/pub/mse/CES2013/13070.pdf)]
+This study examines how stock market listing and capital ownership structures are associated with job quality in France. Using establishment-level data from the REPONSE surveys (2005–2023), we construct a synthetic index that captures pay policy, job security, working hours, and training. We show that establishments that belong to listed companies exhibit lower overall job quality, which is driven by greater work intensity, weaker job security, and more individualized pay practices and is partly offset by higher training expenditures. These differences have widened over time, while workers’ bargaining power mitigates some of these negative effects.
 
-- Darcillon, Thibault (2016) "Do Interactions between Finance and Labour Market Institutions Affect the Income Distribution?", *LABOUR: Review of Labour Economics and Industrial Relations*, 30(3), 235-257 [[Article](https://onlinelibrary.wiley.com/doi/abs/10.1111/labr.12070)][[Working Paper](ftp://mse.univ-paris1.fr/pub/mse/CES2012/12089.pdf)]
+</details>
 
-- Darcillon, Thibault (2015), "Corporate Governance Reforms and Political Partisanship: An Empirical Analysis in 16 OECD Countries", *Business and Politics*, 17(4), 661-696 [[Article](https://www.cambridge.org/core/journals/business-and-politics/article/abs/corporate-governance-reforms-and-political-partisanship-an-empirical-analysis-in-16-oecd-countries/25768BC379C94D8EF804AC056457A297)][[Working Paper](ftp://mse.univ-paris1.fr/pub/mse/CES2011/11063.pdf)]
+**Political Involvement and Formation of Taxation Preferences**  
+With Bilal El Rafhi
 
-- Darcillon, Thibault (2015), "How does Finance Affect Labor Market Institutions? An Empirical Analysis in 16 OECD Countries", *Socio-Economic Review*, 13(3), 477-504 [[Article](https://academic.oup.com/ser/article-abstract/13/3/477/1666050?redirectedFrom=fulltext)]
+---
 
-- Azizi, Karim & Thibault Darcillon (2014), "The Political Economy of Easy Credit Policies", *Journal of Income Distribution*, 23(3-4), 84-105 [[Article](https://jid.journals.yorku.ca/index.php/jid/article/view/40311)] 
+## Forthcoming Articles
 
-- Darcillon, Thibault (2013), "Mesurer l'impact de l'effet partisan sur les réformes de *corporate governance*", *Revue Économique*, 64(3), pp. 445-455 [[Article](https://shs.cairn.info/revue-economique-2013-3-page-445?lang=fr)]  
+**The Structural Limits of Supranational Regulation: Platform Capitalism and the Wage Relation in Ireland and Spain (1970–2026)**  
+With Blanca Lozano (2027)  
+*Socio-Economic Review* — Conditionally accepted
+
+**La qualité de l'emploi dans les pays de l'OCDE : Construction d'un indicateur synthétique multidimensionnel (1993–2024)**  
+With Yasmine Mohamed (2027)  
+*Relations Industrielles / Industrial Relations* — Forthcoming
+
+---
+
+## Publications in Peer-Reviewed Journals
+
+**Job Destruction, Workforce Characteristics and Economic Performance: Evidence from Firm-Level Data in France, 2003–2018**  
+With Paul Lagneau-Ymonet, Jaime Montana and Bénédicte Reynaud (2026)  
+*Revue Économique*, 77(2)  
+[Article](https://shs.cairn.info/revue-economique-2026-2-page-199?lang=en)
+
+**The Effect of Financial Deregulation on Effective Tax Rates: Evidence for 17 OECD Countries (1973–2022) and the United States (1913–2019)**  
+2026  
+*Applied Economics*, 58(39)  
+[Article](https://www.tandfonline.com/doi/full/10.1080/00036846.2025.2536878) |
+[Blog](https://aoc.media/analyse/2024/12/03/liberalisation-financiere-et-niveaux-de-taxation/)
+
+**Brahmin Left versus Merchant Right? Political Support and Policy Preferences in Western Democracies**  
+With Bruno Amable (2025)  
+*Revue de la Régulation*, 38  
+[Article](https://journals.openedition.org/regulation/25121) |
+[Working Paper](https://archive-ouverte.unige.ch/unige:159102) |
+[Supplementary Appendix](https://www.dropbox.com/scl/fi/uhymt83ax5sdistx59tym/supplementary_appendix.pdf?rlkey=dabluq4lphftyihug3ctte8jx&e=1&st=eagzt7ie&dl=0)
+
+**The Evolution of Affluent Support for Redistribution in Germany in the Context of Rising Inequalities**  
+With Bilal El Rafhi (2024)  
+*European Journal of Political Economy*, 85  
+[Article](https://www.sciencedirect.com/science/article/pii/S0176268024001162)
+
+**Job Quality and Institutional Investors: Evidence in 17 OECD Countries, 1990–2017**  
+With Yasmine Mohamed (2024)  
+*European Journal of Industrial Relations*, 31(4), 487–514  
+[Article](https://journals.sagepub.com/eprint/J3FG22XJGUZJW5HSYAXS/full)
+
+**Union Bargaining Power and Institutional Investors: Evidence from 21 OECD Countries, 1980–2017**  
+With Yasmine Mohamed (2023)  
+*ILR Review*, 76(5), 864–889  
+[Article](https://journals.sagepub.com/doi/10.1177/00197939231181586) |
+[Blog](https://futuresofwork.co.uk/2024/04/29/how-the-rising-influence-of-institutional-investors-undermines-the-bargaining-power-of-trade-unions/)
+
+**The Brahmin Left, the Merchant Right, and the *Bloc Bourgeois***  
+With Bruno Amable (2022)  
+*Review of International Political Economy*, 29(4), 1342–1367  
+[Article](https://www.tandfonline.com/doi/full/10.1080/09692290.2021.1913440) |
+[Working Paper](https://archive-ouverte.unige.ch/unige:132236) |
+[Blog](https://marxistsociology.org/2022/10/the-brahmin-left-the-merchant-right-and-the-bloc-bourgeois/)
+
+**Gouvernance d'entreprise : 40 ans d'évolution**  
+With Antoine Rebérioux (2020)  
+*Revue d'économie financière*, 1(37), 173–185  
+[Article](https://shs.cairn.info/revue-d-economie-financiere-2020-1-page-173?lang=fr&contenu=article)
+
+**Finance et inégalités. Une approche d'économie politique**  
+2019  
+*Actes de Recherche en Sciences Sociales*, 229, 72–85  
+[Article](https://shs.cairn.info/revue-actes-de-la-recherche-en-sciences-sociales-2019-4-page-72?lang=fr)
+
+**Labor-Market Volatility and Financial Development in the Advanced OECD Countries: Does Labor Market Regulation Matter?**  
+2016  
+*Comparative Economic Studies*, 58(2), 254–278  
+[Article](https://link.springer.com/article/10.1057/ces.2016.2) |
+[Working Paper](ftp://mse.univ-paris1.fr/pub/mse/CES2013/13070.pdf)
+
+**Do Interactions between Finance and Labour Market Institutions Affect the Income Distribution?**  
+2016  
+*LABOUR: Review of Labour Economics and Industrial Relations*, 30(3), 235–257  
+[Article](https://onlinelibrary.wiley.com/doi/abs/10.1111/labr.12070) |
+[Working Paper](ftp://mse.univ-paris1.fr/pub/mse/CES2012/12089.pdf)
+
+**Corporate Governance Reforms and Political Partisanship: An Empirical Analysis in 16 OECD Countries**  
+2015  
+*Business and Politics*, 17(4), 661–696  
+[Article](https://www.cambridge.org/core/journals/business-and-politics/article/abs/corporate-governance-reforms-and-political-partisanship-an-empirical-analysis-in-16-oecd-countries/25768BC379C94D8EF804AC056457A297) |
+[Working Paper](ftp://mse.univ-paris1.fr/pub/mse/CES2011/11063.pdf)
+
+**How Does Finance Affect Labor Market Institutions? An Empirical Analysis in 16 OECD Countries**  
+2015  
+*Socio-Economic Review*, 13(3), 477–504  
+[Article](https://academic.oup.com/ser/article-abstract/13/3/477/1666050?redirectedFrom=fulltext)
+
+**The Political Economy of Easy Credit Policies**  
+With Karim Azizi (2014)  
+*Journal of Income Distribution*, 23(3–4), 84–105  
+[Article](https://jid.journals.yorku.ca/index.php/jid/article/view/40311)
+
+**Mesurer l'impact de l'effet partisan sur les réformes de *corporate governance***  
+2013  
+*Revue Économique*, 64(3), 445–455  
+[Article](https://shs.cairn.info/revue-economique-2013-3-page-445?lang=fr)
+
+---
 
 ## Book Chapters
 
-- Darcillon, Thibault (2022), "Finance, Risk, and Inequality",  [*Handbook on Risk and Inequality*](https://www.e-elgar.com/shop/gbp/handbook-on-risk-and-inequality-9781788972253.html), Curran <span class="smallcaps">Dean</span> (dir.), Edward Edgar Publishing [[Chapter](https://www.dropbox.com/scl/fi/nlf1wwnto62xoaufvx70a/2022_Handbook-on-Risk-and-Inequality-Chapter-2_-Finance-risk-and-inequality.pdf?rlkey=pg1fmbxgo0ru6et838s6i1jdt&st=9cj20gwp&dl=0)] 
+**Finance, Risk, and Inequality**  
+2022  
+In Dean Curran (ed.), 
+*[Handbook on Risk and Inequality](https://www.e-elgar.com/shop/gbp/handbook-on-risk-and-inequality-9781788972253.html)*, 
+Edward Elgar Publishing.  
+[Chapter](https://www.dropbox.com/scl/fi/nlf1wwnto62xoaufvx70a/2022_Handbook-on-Risk-and-Inequality-Chapter-2_-Finance-risk-and-inequality.pdf?rlkey=pg1fmbxgo0ru6et838s6i1jdt&st=9cj20gwp&dl=0)
 
-- Brunet, Carole, Thibault Darcillon & Géraldine Rieucau (2017), "Introduction", [*Economie sociale et économie politique : regards croisés sur l'histoire et sur les enjeux contemporains*](https://pul.uclouvain.be/book/?gcoi=29303100481340), Carole <span class="smallcaps">Brunet</span>, Thibault <span class="smallcaps">Darcillon</span>, et Géraldine <span class="smallcaps">Rieucau</span> (dir.), Presses universitaires de Louvain, 390 p., *Cahier du CIRTES*, hors série n°7 
+**Introduction**  
+With Carole Brunet and Géraldine Rieucau (2017)  
+In Carole Brunet, Thibault Darcillon and Géraldine Rieucau (eds.), 
+*[Économie sociale et économie politique : regards croisés sur l'histoire et sur les enjeux contemporains](https://pul.uclouvain.be/book/?gcoi=29303100481340)*, 
+Presses universitaires de Louvain, 390 p., *Cahier du CIRTES*, hors série no. 7.
+
+---
 
 ## Book Reviews
 
-- Darcillon, Thibault (2023), "De la diffusion des idées à l'adoption de réformes néolibérales : la France fait-elle vraiment exception ?", *Revue Française de Socio-Economie*, 31(2), 271-278 [[Article](https://shs.cairn.info/revue-francaise-de-socio-economie-2023-2-page-271?lang=fr)]
+**De la diffusion des idées à l'adoption de réformes néolibérales : la France fait-elle vraiment exception ?**  
+2023  
+*Revue Française de Socio-Économie*, 31(2), 271–278  
+[Article](https://shs.cairn.info/revue-francaise-de-socio-economie-2023-2-page-271?lang=fr)
 
-- Darcillon, Thibault (2023), "Book review : Labor in the Age of Finance. Pensions, politics and corporations from deindustrialization to Dodd-Frank by Sanford Jacoby," *Competition & Change*, 27(5), 874-876 [[Article](https://journals.sagepub.com/doi/10.1177/10245294221146218)] 
+**Labor in the Age of Finance: Pensions, Politics and Corporations from Deindustrialization to Dodd-Frank**, by Sanford Jacoby  
+2023  
+*Competition & Change*, 27(5), 874–876  
+[Article](https://journals.sagepub.com/doi/10.1177/10245294221146218)
 
-- Darcillon, Thibault (2021), "Les serfs du numérique. À propos de : Cédric Durand, *Techno-féodalisme. Critique de l’économie numérique*. Zones", *La Vie des idées* [[Article](https://laviedesidees.fr/Durand-Techno-feodalisme)]
+**Les serfs du numérique**  
+Review of Cédric Durand, *Techno-féodalisme. Critique de l'économie numérique*  
+2021  
+*La Vie des idées*  
+[Article](https://laviedesidees.fr/Durand-Techno-feodalisme)
 
-
-
-
+---
 
 ## Other Publications
 
-- Darcillon, Thibault (2013), "Économie politique de la libéralisation financière. Les réformes de dérégulation financière et de *corporate governance* dans les pays de l'OCDE", *Revue de la Régulation*, 14(2) [[Article](https://doi.org/10.4000/regulation.10366)]
+**Économie politique de la libéralisation financière. Les réformes de dérégulation financière et de *corporate governance* dans les pays de l'OCDE**  
+2013  
+*Revue de la Régulation*, 14(2)  
+[Article](https://doi.org/10.4000/regulation.10366)
