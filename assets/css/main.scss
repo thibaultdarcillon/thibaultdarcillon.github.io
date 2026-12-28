@@ -2,11 +2,8 @@
 ---
 
 /*
- * This file controls what is imported from /_sass
- *
- * Note that the files are processed in the order they are imported,
- * so they are partly sorted by the dependencies.
- * The first two lines of the file are required by Jekyll.
+ * Main stylesheet.
+ * Keep the two lines of Jekyll front matter above.
  */
 
 @import
@@ -43,12 +40,13 @@
     "vendor/font-awesome/brands"
 ;
 
+
 /* =========================================
    Colour palette
    ========================================= */
 
-$academic-blue: #22427C;
-$academic-blue-dark: #17365D;
+$academic-blue:       #22427C;
+$academic-blue-dark:  #17365D;
 $academic-blue-light: #B5C5D5;
 
 
@@ -75,14 +73,44 @@ body {
 }
 
 .page__content h2 {
+    color: $academic-blue;
     font-size: 1.1em;
     font-weight: 600;
-    color: $academic-blue;
 }
 
 .page__content h3 {
-    font-size: 1.0em;
+    font-size: 1em;
     font-weight: 600;
+}
+
+
+/* =========================================
+   Text alignment
+   ========================================= */
+
+/* Default for all pages: justified paragraphs. */
+.page__content p {
+    text-align: justify;
+}
+
+/* Homepage only: left-align prose, not navigation links. */
+.page__content:has(#homepage-contact) p:not(.home-navigation) {
+    text-align: left;
+    line-height: 1.65;
+}
+
+/* Homepage links to Research, CV, Teaching and PhD supervision. */
+.page__content p.home-navigation {
+    text-align: right;
+    margin-top: 0.8em;
+    margin-bottom: 1.8em;
+}
+
+/* Postal address and email. */
+.page__content .home-contact,
+.page__content .home-contact p {
+    text-align: left;
+    line-height: 1.6;
 }
 
 
@@ -106,7 +134,9 @@ body {
    ========================================= */
 
 .author__urls a,
-.author__urls a:visited {
+.author__urls a:visited,
+.author__name a,
+.author__name a:visited {
     color: $academic-blue;
 }
 
@@ -114,37 +144,29 @@ body {
     color: $academic-blue-dark;
 }
 
-.author__name a,
-.author__name a:visited {
-    color: $academic-blue;
-}
-
 
 /* =========================================
-   Home page navigation links
+   Homepage navigation links
    ========================================= */
 
 .page__content .home-link {
     display: inline-flex;
     align-items: center;
     gap: 7px;
+    padding-bottom: 3px;
 
     color: $academic-blue;
     font-size: 0.9em;
     font-weight: 500;
-
     text-decoration: none !important;
     border-bottom: 1px solid $academic-blue-light;
 
-    padding-bottom: 3px;
-
-    transition: color 0.2s ease,
-                border-color 0.2s ease;
+    transition: color 0.2s ease, border-color 0.2s ease;
 }
 
-.page__content .home-link:hover {
+.page__content .home-link:hover,
+.page__content .home-link:focus-visible {
     color: $academic-blue-dark;
-    text-decoration: none !important;
     border-bottom-color: $academic-blue-dark;
 }
 
@@ -153,10 +175,8 @@ body {
 }
 
 
-
-
 /* =========================================
-   Research abstracts
+   Research abstracts and icons
    ========================================= */
 
 .page__content .research-abstract summary {
@@ -174,26 +194,9 @@ body {
     border-left: 3px solid $academic-blue;
 }
 
-
 .research-icon {
-    color: #22427C;
-    margin-right: 8px;
     width: 1.2em;
+    margin-right: 8px;
+    color: $academic-blue;
     text-align: center;
-}
-
-/* =========================================
-   Text alignment
-   ========================================= */
-
-.page__content p {
-    text-align: justify !important;
-}
-
-/* Keep navigation and contact details left-aligned */
-
-.page__content .home-navigation,
-.page__content .home-contact,
-.page__content .home-contact p {
-    text-align: left !important;
 }
