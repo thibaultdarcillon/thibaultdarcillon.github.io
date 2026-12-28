@@ -6,7 +6,7 @@ author_profile: true
 
 <style>
 .page__content > p {
-    text-align: justify;
+    text-align: left;
     line-height: 1.65;
 }
 
@@ -43,10 +43,7 @@ author_profile: true
     line-height: 1.6;
 }
 
-@media (max-width: 600px) {
-    .page__content > p {
-        text-align: left;
-    }
+
 }
 </style>
 
