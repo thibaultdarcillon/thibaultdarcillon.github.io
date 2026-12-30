@@ -6,7 +6,7 @@ author_profile: true
 
 <style>
 .page__content > p {
-    text-align: left;
+    text-align: left !important;
     line-height: 1.65;
 }
 
@@ -16,16 +16,16 @@ author_profile: true
     gap: 7px;
     font-size: 0.9em;
     font-weight: 500;
-    color: #2c5282;
+    color: #22427C;
     text-decoration: none !important;
-    border-bottom: 1px solid #b5c5d5;
+    border-bottom: 1px solid #B5C5D5;
     padding-bottom: 3px;
     transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .home-link:hover {
-    color: #17365d;
-    border-bottom-color: #17365d;
+    color: #17365D;
+    border-bottom-color: #17365D;
 }
 
 .home-link::after {
@@ -43,7 +43,11 @@ author_profile: true
     line-height: 1.6;
 }
 
-
+.research-icon {
+    color: #22427C;
+    margin-right: 8px;
+    width: 1.2em;
+    text-align: center;
 }
 </style>
 
@@ -53,19 +57,33 @@ I am an **Associate Professor of Economics** (*Maître de conférences HDR*) at 
 
 ## Research interests
 
-My research focuses on the transformations of contemporary capitalist economies from a comparative political economy perspective. I examine the political and institutional factors driving these transformations and their consequences for labour markets, income inequality, and political cleavages. My work combines institutional and econometric analysis, using cross-country, firm-level, and individual survey data. My work is organised around three main research areas. 
+My research lies at the intersection of comparative political economy and institutional economics. I study the transformations of contemporary capitalist economies, their political and institutional determinants, and their consequences for employment relations, income distribution, and political cleavages. A central question throughout my work is how economic transformations, power relations between social groups, and institutional change interact. My research combines institutional analysis, international comparisons, and econometric methods using macroeconomic, firm-level, and individual survey data.
 
-### <i class="fas fa-landmark research-icon"></i> Political economy of finance and institutional change
+My work is organised around three main research areas.
 
-I examine the political and institutional determinants of financial liberalisation and corporate governance reforms in OECD countries. Within the broader framework of comparative capitalism, I analyse how the interactions between economic interests, political actors, and institutional arrangements shape the evolution of financial systems.
+### <i class="fas fa-landmark research-icon"></i> Political economy of financialisation and institutional change
 
-### <i class="fas fa-chart-line research-icon"></i> Financial systems, labour markets, and income inequality
+My earlier research examines the political and institutional determinants of financial liberalisation and corporate governance reforms in OECD countries. Within the broader framework of comparative capitalism, I analyse how economic interests, political actors, and existing institutional arrangements shape the evolution of financial systems.
 
-My research focuses on the implications of financialisation and changing corporate governance structures for employment, job quality, workers’ bargaining power, and income distribution. Combining macroeconomic and microeconomic perspectives, I explore how financial institutions, ownership structures, and shareholder interests shape employment relations and contribute to economic inequality. My recent work extends this perspective to the regulation of platform capitalism in Europe.
+My findings highlight the role of governments’ political orientation and changing social coalitions in the adoption of shareholder-oriented reforms, without implying convergence towards a single model of capitalism. I have extended this research to the effects of financial deregulation on effective tax rates on capital and labour, highlighting the role of changes in ownership structures in explaining the decline in capital taxation.
+
+### <i class="fas fa-chart-line research-icon"></i> Financialisation, labour markets, and income inequality
+
+A second strand of my research investigates the consequences of financialisation for employment relations and economic inequality. My findings show that financial development and the growing influence of institutional investors are associated with weaker workers’ bargaining power, reduced employment protection, and lower job quality. They also highlight the role of labour market institutions in mitigating some of the distributional consequences of financialisation.
+
+My recent research investigates these mechanisms using firm- and establishment-level data. These projects examine the determinants of job destruction, the relationship between capital ownership structures and job quality in France, and the effects of ownership concentration on executive compensation in the United States and Canada.
+
+My work on platform capitalism extends this perspective to the transformations of the wage relation in the digital economy. A comparative study of Spain and Ireland examines the structural limits of national and supranational regulation in a context of growing dependence on privately controlled digital infrastructures.
 
 ### <i class="fas fa-users research-icon"></i> Inequality, political cleavages, and policy preferences
 
-My more recent research explores how economic inequalities and institutional transformations shape political preferences and electoral behaviour. I investigate the evolution of preferences towards redistribution, taxation, economic openness, and environmental protection across socioeconomic groups. I am also interested in the formation and transformation of social blocs, the relationship between voters’ preferences and party positions, and the implications of these dynamics for contemporary capitalism.
+My more recent research examines how economic inequalities and institutional transformations shape individual policy preferences, electoral behaviour, and the formation of social blocs.
+
+My work on Western democracies investigates the extent to which segments of affluent voters share similar policy preferences across traditional political divides, particularly regarding redistribution, economic openness, and government intervention. Research on Germany also shows that support for redistribution among higher-income groups can increase in a context of rising inequality.
+
+My ongoing research examines the formation and transformation of social blocs in Iceland, the relationship between voters’ preferences and party positions, and the determinants of taxation and environmental preferences. My work on environmental protection highlights how preferences differ across income groups depending on the policy instruments considered and the distribution of the costs associated with the ecological transition.
+
+Taken together, these three research areas seek to provide an integrated understanding of institutional change in contemporary capitalism, its distributional consequences, and the political dynamics associated with these transformations.
 
 <p class="home-navigation">
     <a class="home-link" href="{{ '/research/' | relative_url }}">
@@ -107,7 +125,9 @@ My main teaching areas include:
 
 ## PhD supervision
 
-I currently supervise or co-supervise four PhD students in economics and political science at Université Paris VIII, Université Sorbonne Paris Nord, and the University of Tübingen (Germany). Their research projects cover a range of topics in comparative political economy, including financialisation and labour relations, inclusive economic development, electoral dynamics and political cleavages, and dependent capitalism.
+I currently supervise or co-supervise four PhD students in economics and political science at Université Paris VIII, Université Sorbonne Paris Nord, and the University of Tübingen (Germany).
+
+Their research projects cover a range of topics in comparative political economy, including financialisation and labour relations, inclusive economic development, electoral dynamics and political cleavages, and dependent capitalism.
 
 <p class="home-navigation">
     <a class="home-link" href="{{ '/phd/' | relative_url }}">
