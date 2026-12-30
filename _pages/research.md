@@ -98,9 +98,22 @@ With Bilal El Rafhi
 With Blanca Lozano (2027)  
 *Socio-Economic Review* — Conditionally accepted
 
+<details class="research-abstract" markdown="1">
+<summary>Abstract</summary>
+
+Drawing on Regulation Theory, this article asks whether national modes of regulation, embedded in the European Union’s supranational framework, can durably stabilize the wage-labor nexus against transnational platform capitalism. It compares Ireland and Spain as contrasting poles of regulatory intensity. Spain’s Riders’ Law sought to reabsorb platform work into standard employment but left subcontracting intact and algorithmic control in private hands; Ireland’s limited intervention instead protects a development model built mainly on United States foreign direct investment. The analysis shows that European integration, by subordinating labor to macroeconomic stability, eroded the national institutional and productive capacities that confronting digital capital requires. Platforms operate transnationally while enforcement remains national, yet scale alone does not explain this: the Union, able to impose fiscal discipline, returns responsibility for platform work to Member States. The limits of platform regulation are structural, rooted in Europe's neoliberal orientation and dependence on foreign, privately controlled digital infrastructure.
+
+</details>
+
 **La qualité de l'emploi dans les pays de l'OCDE : Construction d'un indicateur synthétique multidimensionnel (1993–2024)**  
 With Yasmine Mohamed (2027)  
 *Relations Industrielles / Industrial Relations* — Forthcoming
+
+<details class="research-abstract" markdown="1">
+<summary>Abstract</summary>
+
+Cet article propose une nouvelle mesure de la qualité de l'emploi dans 16 pays de l'OCDE sur la période 1993–2024. Plus spécifiquement, il a pour objectif de proposer une mesure objective de la qualité de l'emploi et d'examiner et d'expliquer son évolution dans le temps et entre les pays. En suivant la distinction entre qualité de l'emploi et qualité du travail, nous développons un indice additif comparatif de la qualité de l'emploi fondé sur des aspects extrinsèques, composé de trois dimensions : le salaire, les formes d’emploi et la sécurité d'emploi et le temps de travail. Nos résultats indiquent un léger déclin continu de la qualité de l'emploi dans la majorité des pays de l'OCDE, avec des évolutions contrastées dans le temps. Une forte hétérogénéité entre les pays est également observée, avec des niveaux de qualité de l'emploi plus élevés dans les pays nordiques et certains pays d'Europe continentale, et des niveaux plus faibles dans les pays anglo-saxons et d'Europe du Sud.
+</details>
 
 ---
 
