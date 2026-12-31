@@ -10,6 +10,8 @@ author_profile: true
     line-height: 1.65;
 }
 
+/* Navigation links */
+
 .home-link {
     display: inline-flex;
     align-items: center;
@@ -38,16 +40,69 @@ author_profile: true
     margin-bottom: 1.8em;
 }
 
-.home-contact {
-    text-align: left;
-    line-height: 1.6;
-}
+/* Research icons */
 
 .research-icon {
     color: #22427C;
     margin-right: 8px;
     width: 1.2em;
     text-align: center;
+}
+
+/* Contact and institutional logo */
+
+.home-contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.contact-details {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+.contact-logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-shrink: 0;
+}
+
+.contact-logo img {
+    display: block;
+    width: 165px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.contact-logo a {
+    text-decoration: none !important;
+    border: none !important;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .home-contact {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .contact-logo {
+        justify-content: flex-start;
+    }
+
+    .contact-logo img {
+        width: 120px;
+    }
 }
 </style>
 
@@ -138,13 +193,24 @@ Their research projects cover a range of topics in comparative political economy
 ## Contact
 
 <div class="home-contact">
-    <strong>Thibault Darcillon</strong><br>
-    Université Paris VIII Vincennes – Saint-Denis<br>
-    UFR AES – Économie et Gestion<br>
-    2 rue de la Liberté<br>
-    93526 Saint-Denis Cedex, France<br><br>
-    <strong>Email:</strong>
-    <a href="mailto:thibault.darcillon@univ-paris8.fr">
-        thibault.darcillon@univ-paris8.fr
-    </a>
+
+    <div class="contact-details">
+        <strong>Thibault Darcillon</strong><br>
+        Université Paris VIII Vincennes – Saint-Denis<br>
+        UFR AES – Économie et Gestion<br>
+        2 rue de la Liberté<br>
+        93526 Saint-Denis Cedex, France<br><br>
+        <strong>Email:</strong>
+        <a href="mailto:thibault.darcillon@univ-paris8.fr">
+            thibault.darcillon@univ-paris8.fr
+        </a>
+    </div>
+
+    <div class="contact-logo">
+        <a href="https://www.univ-paris8.fr/">
+            <img src="{{ '/assets/logos/paris8.png' | relative_url }}"
+                 alt="Université Paris VIII">
+        </a>
+    </div>
+
 </div>
