@@ -199,7 +199,7 @@ author_profile: true
 <div class="cv-entry">
     <div class="cv-date">2021–present</div>
     <div>
-        <div class="cv-position">Member of the LED Research Centre Council, since 2021.</div>
+        <div class="cv-position">Member of the LED Research Centre Council.</div>
     </div>
 </div>
 
@@ -231,6 +231,7 @@ author_profile: true
     <div>
         <div class="cv-position">Member of the Examination Committee</div>
         <div class="cv-institution">Bachelor's Programme in Economics and Management</div>
+       <div class="cv-details"><i>Jury de la Licence Économie-Gestion</i></div>
     </div>
 </div>
 
