@@ -90,7 +90,7 @@ M1 EMD3P | Université Paris VIII | Since 2020
 [Syllabus](/assets/pdf/PolEco_syllabus_2026-2027.pdf)
 
 **Économie des organisations et des institutions**  
-M1 EMD3P / ESSI | Université Paris VIII | Since 2021  
+M1 EMD3P / ESSOR | Université Paris VIII | Since 2021  
 [Syllabus](/assets/pdf/EcoOrg_Inst_syllabus_2026-2027.pdf)
 
 **Séminaire de préparation au stage et au mémoire**  
@@ -102,7 +102,7 @@ M2 MBFA | Université Paris VIII | Since 2016
 [Syllabus](/assets/pdf/CIBA_syllabus_2026-2027.pdf)
 
 **Économie politique de l'économie sociale et solidaire**  
-M2 ESSI | Université Paris VIII | Since 2025  
+M2 ESSOR | Université Paris VIII | Since 2025  
 [Syllabus](/assets/pdf/EcoPoESS_syllabus.pdf)
 
 ---
