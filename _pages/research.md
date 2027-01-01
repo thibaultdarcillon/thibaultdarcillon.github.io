@@ -92,7 +92,8 @@ With Bilal El Rafhi
 
 ---
 
-## Forthcoming Articles (2) {#forthcoming-articles}
+## Publications in Peer-Reviewed Journals (17) {#publications-in-peer-reviewed-journals}
+
 
 **The Structural Limits of Supranational Regulation: Platform Capitalism and the Wage-Labor Nexus in Ireland and Spain (1970–2026)**  
 With Blanca Lozano (2027)  
@@ -115,9 +116,6 @@ With Yasmine Mohamed (2027)
 Cet article propose une nouvelle mesure de la qualité de l'emploi dans 16 pays de l'OCDE sur la période 1993–2024. Plus spécifiquement, il a pour objectif de proposer une mesure objective de la qualité de l'emploi et d'examiner et d'expliquer son évolution dans le temps et entre les pays. En suivant la distinction entre qualité de l'emploi et qualité du travail, nous développons un indice additif comparatif de la qualité de l'emploi fondé sur des aspects extrinsèques, composé de trois dimensions : le salaire, les formes d’emploi et la sécurité d'emploi et le temps de travail. Nos résultats indiquent un léger déclin continu de la qualité de l'emploi dans la majorité des pays de l'OCDE, avec des évolutions contrastées dans le temps. Une forte hétérogénéité entre les pays est également observée, avec des niveaux de qualité de l'emploi plus élevés dans les pays nordiques et certains pays d'Europe continentale, et des niveaux plus faibles dans les pays anglo-saxons et d'Europe du Sud.
 </details>
 
----
-
-## Publications in Peer-Reviewed Journals (15) {#publications-in-peer-reviewed-journals}
 
 **Job Destruction, Workforce Characteristics and Economic Performance: Evidence from Firm-Level Data in France, 2003–2018**  
 With Paul Lagneau-Ymonet, Jaime Montana and Bénédicte Reynaud (2026)  
