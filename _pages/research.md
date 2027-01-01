@@ -96,7 +96,7 @@ With Bilal El Rafhi
 
 **The Structural Limits of Supranational Regulation: Platform Capitalism and the Wage-Labor Nexus in Ireland and Spain (1970–2026)**  
 With Blanca Lozano (2027)  
-*Socio-Economic Review* — Conditionally accepted
+*Socio-Economic Review* — Forthcoming
 
 <details class="research-abstract" markdown="1">
 <summary>Abstract</summary>
