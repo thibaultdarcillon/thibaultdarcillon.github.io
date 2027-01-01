@@ -112,33 +112,41 @@ I am an **Associate Professor of Economics** (*Maître de conférences HDR*) at 
 
 ## Research interests
 
-My research lies at the intersection of comparative political economy and institutional economics. I study the transformations of contemporary capitalist economies, their political and institutional determinants, and their consequences for employment relations, income distribution, and political cleavages. A central question throughout my work is how economic transformations, power relations between social groups, and institutional change interact. My research combines institutional analysis, international comparisons, and econometric methods using macroeconomic, firm-level, and individual survey data.
+My research lies at the intersection of political economy, institutional economics, and applied economics. I am particularly interested in the interactions between financial systems, labour market institutions, income inequality, and political behaviour. My research examines both the political and institutional determinants of economic policies and their consequences for firms, workers, and households.
 
-My work is organised around three main research areas.
+From a methodological perspective, my work combines comparative institutional analysis with econometric methods, using cross-country panel data, firm- and establishment-level data, and individual survey data.
 
-### <i class="fas fa-landmark research-icon"></i> Political economy of financialisation and institutional change
+My research is organised around three main areas.
 
-My earlier research examines the political and institutional determinants of financial liberalisation and corporate governance reforms in OECD countries. Within the broader framework of comparative capitalism, I analyse how economic interests, political actors, and existing institutional arrangements shape the evolution of financial systems.
+### <i class="fas fa-landmark research-icon"></i> Financial regulation, corporate governance, and public policy
 
-My findings highlight the role of governments’ political orientation and changing social coalitions in the adoption of shareholder-oriented reforms, without implying convergence towards a single model of capitalism. I have extended this research to the effects of financial deregulation on effective tax rates on capital and labour, highlighting the role of changes in ownership structures in explaining the decline in capital taxation.
+My research examines the political and institutional determinants of financial liberalisation, credit policies, and corporate governance reforms in OECD countries. I investigate how governments' political orientation, economic interests, and existing institutional arrangements influence the adoption and implementation of economic reforms.
 
-### <i class="fas fa-chart-line research-icon"></i> Financialisation, labour markets, and income inequality
+I have also explored the implications of financial deregulation for taxation, examining its effects on effective tax rates on capital and labour from both a comparative and a long-term historical perspective.
 
-A second strand of my research investigates the consequences of financialisation for employment relations and economic inequality. My findings show that financial development and the growing influence of institutional investors are associated with weaker workers’ bargaining power, reduced employment protection, and lower job quality. They also highlight the role of labour market institutions in mitigating some of the distributional consequences of financialisation.
+My recent work extends this research to corporate ownership and executive compensation. Using firm-level data from the United States and Canada, I examine how ownership concentration and shareholder identity affect the level, dispersion, and composition of executive pay.
 
-My recent research investigates these mechanisms using firm- and establishment-level data. These projects examine the determinants of job destruction, the relationship between capital ownership structures and job quality in France, and the effects of ownership concentration on executive compensation in the United States and Canada.
+### <i class="fas fa-chart-line research-icon"></i> Finance, labour markets, and income inequality
 
-My work on platform capitalism extends this perspective to the transformations of the wage relation in the digital economy. A comparative study of Spain and Ireland examines the structural limits of national and supranational regulation in a context of growing dependence on privately controlled digital infrastructures.
+A major part of my research focuses on the relationship between financial development, corporate ownership, labour market outcomes, and income distribution.
 
-### <i class="fas fa-users research-icon"></i> Inequality, political cleavages, and policy preferences
+My work examines how financial development and the growing influence of institutional investors affect workers' bargaining power, employment protection, labour market volatility, and job quality. I also investigate how labour market institutions shape these relationships and influence income distribution.
 
-My more recent research examines how economic inequalities and institutional transformations shape individual policy preferences, electoral behaviour, and the formation of social blocs.
+My recent research combines cross-country comparisons with firm- and establishment-level analyses. These projects include the construction of multidimensional indicators of job quality, the analysis of job destruction and firm performance, and the relationship between ownership structures and employment conditions.
 
-My work on Western democracies investigates the extent to which segments of affluent voters share similar policy preferences across traditional political divides, particularly regarding redistribution, economic openness, and government intervention. Research on Germany also shows that support for redistribution among higher-income groups can increase in a context of rising inequality.
+I have also extended this research to the digital economy, examining the effectiveness and limitations of national and European regulatory frameworks in addressing employment conditions in the platform economy.
 
-My ongoing research examines the formation and transformation of social blocs in Iceland, the relationship between voters’ preferences and party positions, and the determinants of taxation and environmental preferences. My work on environmental protection highlights how preferences differ across income groups depending on the policy instruments considered and the distribution of the costs associated with the ecological transition.
+### <i class="fas fa-users research-icon"></i> Inequality, political behaviour, and policy preferences
 
-Taken together, these three research areas seek to provide an integrated understanding of institutional change in contemporary capitalism, its distributional consequences, and the political dynamics associated with these transformations.
+My more recent research examines how economic inequalities and socioeconomic characteristics influence individual policy preferences, electoral behaviour, and political support.
+
+Using international survey data, I investigate differences in preferences towards redistribution, taxation, economic openness, and government intervention across income and educational groups. I am particularly interested in how these preferences evolve over time and how they relate to changes in the distribution of income.
+
+My ongoing research also examines the formation of political coalitions, the relationship between voters' preferences and party positions, and the changing structure of political support. In particular, I use latent class analysis to identify groups of voters based on their policy preferences.
+
+Another strand of my research focuses on environmental preferences. I examine how support for environmental protection and willingness to bear the costs of environmental policies vary across socioeconomic groups, countries, and time.
+
+Taken together, these research areas contribute to a better understanding of the relationships between economic institutions, economic inequality, public policy, and political behaviour.
 
 <p class="home-navigation">
     <a class="home-link" href="{{ '/research/' | relative_url }}">
