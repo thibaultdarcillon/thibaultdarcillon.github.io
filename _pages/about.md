@@ -112,39 +112,27 @@ I am an **Associate Professor of Economics** (*Maître de conférences HDR*) at 
 
 ## Research interests
 
-My research lies at the intersection of political economy, institutional economics, and applied economics. I am particularly interested in the interactions between financial systems, labour market institutions, income inequality, and political behaviour. My research examines both the political and institutional determinants of economic policies and their consequences for firms, workers, and households.
-
-From a methodological perspective, my work combines comparative institutional analysis with econometric methods, using cross-country panel data, firm- and establishment-level data, and individual survey data.
+My research lies at the intersection of political economy, institutional economics, and applied economics. I am particularly interested in the interactions between financial systems, labour market institutions, income inequality, and political behaviour. My research examines both the political and institutional determinants of economic policies and their consequences for firms, workers, and households. From a methodological perspective, my work combines comparative institutional analysis with econometric methods, using cross-country panel data, firm- and establishment-level data, and individual survey data.
 
 My research is organised around three main areas.
 
 ### <i class="fas fa-landmark research-icon"></i> Financial regulation, corporate governance, and public policy
 
-My research examines the political and institutional determinants of financial liberalisation, credit policies, and corporate governance reforms in OECD countries. I investigate how governments' political orientation, economic interests, and existing institutional arrangements influence the adoption and implementation of economic reforms.
-
-I have also explored the implications of financial deregulation for taxation, examining its effects on effective tax rates on capital and labour from both a comparative and a long-term historical perspective.
+My research examines the political and institutional determinants of financial liberalisation, credit policies, and corporate governance reforms in OECD countries. I investigate how governments' political orientation, economic interests, and existing institutional arrangements influence the adoption and implementation of economic reforms. I have also explored the implications of financial deregulation for taxation, examining its effects on effective tax rates on capital and labour from both a comparative and a long-term historical perspective.
 
 My recent work extends this research to corporate ownership and executive compensation. Using firm-level data from the United States and Canada, I examine how ownership concentration and shareholder identity affect the level, dispersion, and composition of executive pay.
 
 ### <i class="fas fa-chart-line research-icon"></i> Finance, labour markets, and income inequality
 
-A major part of my research focuses on the relationship between financial development, corporate ownership, labour market outcomes, and income distribution.
-
-My work examines how financial development and the growing influence of institutional investors affect workers' bargaining power, employment protection, labour market volatility, and job quality. I also investigate how labour market institutions shape these relationships and influence income distribution.
-
-My recent research combines cross-country comparisons with firm- and establishment-level analyses. These projects include the construction of multidimensional indicators of job quality, the analysis of job destruction and firm performance, and the relationship between ownership structures and employment conditions.
+A major part of my research focuses on the relationship between financial development, corporate ownership, labour market outcomes, and income distribution. My work examines how financial development and the growing influence of institutional investors affect workers' bargaining power, employment protection, labour market volatility, and job quality. I also investigate how labour market institutions shape these relationships and influence income distribution. My recent research combines cross-country comparisons with firm- and establishment-level analyses. These projects include the construction of multidimensional indicators of job quality, the analysis of job destruction and firm performance, and the relationship between ownership structures and employment conditions.
 
 I have also extended this research to the digital economy, examining the effectiveness and limitations of national and European regulatory frameworks in addressing employment conditions in the platform economy.
 
 ### <i class="fas fa-users research-icon"></i> Inequality, political behaviour, and policy preferences
 
-My more recent research examines how economic inequalities and socioeconomic characteristics influence individual policy preferences, electoral behaviour, and political support.
+My more recent research examines how economic inequalities and socioeconomic characteristics influence individual policy preferences, electoral behaviour, and political support. Using international survey data, I investigate differences in preferences towards redistribution, taxation, economic openness, and government intervention across income and educational groups. I am particularly interested in how these preferences evolve over time and how they relate to changes in the distribution of income.
 
-Using international survey data, I investigate differences in preferences towards redistribution, taxation, economic openness, and government intervention across income and educational groups. I am particularly interested in how these preferences evolve over time and how they relate to changes in the distribution of income.
-
-My ongoing research also examines the formation of political coalitions, the relationship between voters' preferences and party positions, and the changing structure of political support. In particular, I use latent class analysis to identify groups of voters based on their policy preferences.
-
-Another strand of my research focuses on environmental preferences. I examine how support for environmental protection and willingness to bear the costs of environmental policies vary across socioeconomic groups, countries, and time.
+My ongoing research also examines the formation of political coalitions, the relationship between voters' preferences and party positions, and the changing structure of political support. In particular, I use latent class analysis to identify groups of voters based on their policy preferences. Another strand of my research focuses on environmental preferences. I examine how support for environmental protection and willingness to bear the costs of environmental policies vary across socioeconomic groups, countries, and time.
 
 Taken together, these research areas contribute to a better understanding of the relationships between economic institutions, economic inequality, public policy, and political behaviour.
 
