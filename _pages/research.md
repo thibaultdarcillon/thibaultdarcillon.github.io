@@ -31,14 +31,42 @@ author_profile: true
     margin-top: 0.8em;
     text-align: justify;
 }
+
+/* Conference and seminar presentations */
+
+.page__content .communication-year {
+    color: #22427C;
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #DCE3EB;
+}
+
+.page__content .communication-entry {
+    margin-bottom: 0.9em;
+    line-height: 1.5;
+    text-align: left !important;
+}
+
+.communication-venue {
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+.communication-paper {
+    font-size: 0.94em;
+    font-style: italic;
+}
+
 </style>
 
 [ Work in Progress (5) ](#work-in-progress){: .btn .btn--inverse}
-[ Forthcoming Articles (2) ](#forthcoming-articles){: .btn .btn--inverse}
-[ Journal Articles (15) ](#publications-in-peer-reviewed-journals){: .btn .btn--inverse}
+[ Journal Articles (17) ](#publications-in-peer-reviewed-journals){: .btn .btn--inverse}
 [ Book Chapters (2) ](#book-chapters){: .btn .btn--inverse}
 [ Book Reviews (3) ](#book-reviews){: .btn .btn--inverse}
 [ Other Publications (1) ](#other-publications){: .btn .btn--inverse}
+[ Conference and Seminar Presentations (55) ](#communications){: .btn .btn--inverse}
 
 ## Work in Progress (5) {#work-in-progress}
 
@@ -115,6 +143,7 @@ With Yasmine Mohamed (2027)
 
 Cet article propose une nouvelle mesure de la qualité de l'emploi dans 16 pays de l'OCDE sur la période 1993–2024. Plus spécifiquement, il a pour objectif de proposer une mesure objective de la qualité de l'emploi et d'examiner et d'expliquer son évolution dans le temps et entre les pays. En suivant la distinction entre qualité de l'emploi et qualité du travail, nous développons un indice additif comparatif de la qualité de l'emploi fondé sur des aspects extrinsèques, composé de trois dimensions : le salaire, les formes d’emploi et la sécurité d'emploi et le temps de travail. Nos résultats indiquent un léger déclin continu de la qualité de l'emploi dans la majorité des pays de l'OCDE, avec des évolutions contrastées dans le temps. Une forte hétérogénéité entre les pays est également observée, avec des niveaux de qualité de l'emploi plus élevés dans les pays nordiques et certains pays d'Europe continentale, et des niveaux plus faibles dans les pays anglo-saxons et d'Europe du Sud.
 </details>
+
 
 
 **Job Destruction, Workforce Characteristics and Economic Performance: Evidence from Firm-Level Data in France, 2003–2018**  
@@ -246,3 +275,316 @@ Review of Cédric Durand, *Techno-féodalisme. Critique de l'économie numériqu
 2013  
 *Revue de la Régulation*, 14(2)  
 [Article](https://doi.org/10.4000/regulation.10366)
+
+---
+
+## Conference and Seminar Presentations (55) {#communications}
+
+### 2026
+{: .communication-year}
+
+**SASE – Society for the Advancement of Socio-Economics**  
+<span class="communication-paper">The Political Economy of Environmental Protection</span>  
+<span class="communication-paper">Do Institutional Investors Influence Corporate Governance and Compensation? Evidence for Canada and the US.</span>  
+<span class="communication-venue">Sciences Po Bordeaux, France, 1–4 July</span>
+{: .communication-entry}
+
+### 2025
+{: .communication-year}
+
+**AFEP – Association Française d'Économie Politique**  
+<span class="communication-paper">Job Quality, Bargaining Power, and Capital Ownership Structure</span>  
+<span class="communication-venue">Sciences Po Bordeaux, France, 18–20 June</span>
+{: .communication-entry}
+
+### 2024
+{: .communication-year}
+
+**AFEP – Association Française d'Économie Politique**  
+<span class="communication-paper">The Effect of Financial Deregulation on Effective Tax Rates</span>  
+<span class="communication-venue">Université de Montpellier, 2–5 July</span>
+{: .communication-entry}
+
+**Journée d'études « Régulation, État et capitalismes »**  
+<span class="communication-paper">Finance, inégalités et clivages socio-politiques</span>  
+<span class="communication-venue">CLERSÉ, Université de Lille, 11–12 June</span>
+{: .communication-entry}
+
+### 2023
+{: .communication-year}
+
+**Séminaire « Recherches en Economie et Socioéconomie Politique, des Institutions et des Régulations » (RESPIR)**  
+<span class="communication-paper">The Effect of Financial Deregulation on Top Marginal Income Tax Rates : Cross-Country Evidence, 1973–2015</span>  
+<span class="communication-venue">EconomiX, Université Paris Nanterre, 21 November</span>
+{: .communication-entry}
+
+**International Working Party on Labour Market Segmentation – Adjusting to a World of Instability: Workers, Firms and Institutions**  
+<span class="communication-paper">Institutional Investors and Job Quality: Evidence in 17 OECD Countries, 1990–2017</span>  
+<span class="communication-venue">CNAM, Paris, 14–17 September</span>
+{: .communication-entry}
+
+**42e Journées de l'Association d'Économie Sociale (AÉS)**  
+<span class="communication-paper">Institutional Investors and Job Quality: Evidence in 17 OECD Countries, 1990–2017</span>  
+<span class="communication-venue">Université de Perpignan Via Domitia, 28–29 August</span>
+{: .communication-entry}
+
+**AFEP – Association Française d'Économie Politique**  
+<span class="communication-paper">Institutional Investors and Job Quality: Evidence in 17 OECD Countries, 1990–2017</span>  
+<span class="communication-venue">Université Paris Cité, 6–7 July</span>
+{: .communication-entry}
+
+**Séminaire « Économie politique du changement institutionnel »**  
+<span class="communication-paper">Institutional Investors, Union Bargaining Power and Job Quality: Evidence in 19 OECD Countries, 1990–2017</span>  
+<span class="communication-venue">CES, Université Paris I Panthéon-Sorbonne, 16 June</span>
+{: .communication-entry}
+
+**Séminaire ARC3 – Accumulation, Régulation et Crises 3**  
+<span class="communication-paper">Idéologie et attentes sociales : une analyse empirique dans les démocraties occidentales</span>  
+<span class="communication-venue">MSH Paris Nord, 12 June</span>
+{: .communication-entry}
+
+### 2022
+{: .communication-year}
+
+**Journée d'études « Inégalités et vote »**  
+<span class="communication-paper">Brahmin left versus merchant right. An analysis of political and policy preferences in Western democracies</span>  
+<span class="communication-venue">Université Paris VIII Vincennes-Saint-Denis, 13 December</span>
+{: .communication-entry}
+
+**SASE – Society for the Advancement of Socio-Economics**  
+<span class="communication-paper">Job Quality and Institutional Investors: Evidence in 19 OECD Countries, 1990–2017</span>  
+<span class="communication-paper">The determinants of job destruction. Evidence from firm-level data in France, 2003–2018</span>  
+<span class="communication-paper">Brahmin left versus merchant right? How useful is this distinction for the analysis of political divides in Western democracies?</span>  
+<span class="communication-venue">University of Amsterdam, Netherlands, 9–11 July</span>
+{: .communication-entry}
+
+**AFEP – Association Française d'Économie Politique**  
+<span class="communication-paper">Brahmin left versus merchant right? How useful is this distinction for the analysis of political divides in Western democracies?</span>  
+<span class="communication-venue">Université de Picardie Jules Verne, Amiens, 29 June</span>
+{: .communication-entry}
+
+**Séminaire « Économie politique du changement institutionnel »**  
+<span class="communication-paper">Dynamiques de l'emploi et restructurations des postes : les déterminants des réductions de postes dans les entreprises de plus de 50 salariés en France entre 2002 et 2018 (with P. Lagneau-Ymonet and B. Reynaud)</span>  
+<span class="communication-venue">CES, Université Paris I Panthéon-Sorbonne, 21 January</span>
+{: .communication-entry}
+
+### 2021
+{: .communication-year}
+
+**Lunch Seminar in Applied Economics**  
+<span class="communication-paper">The Brahmin Left, the Merchant Right, and the Bloc Bourgeois</span>  
+<span class="communication-venue">Paris School of Economics, 12 January</span>
+{: .communication-entry}
+
+### 2020
+{: .communication-year}
+
+**Séminaire « Économie politique du changement institutionnel »**  
+<span class="communication-paper">The Brahmin Left, the Merchant Right, and the Bloc Bourgeois (with Bruno Amable)</span>  
+<span class="communication-venue">CES, Université Paris I Panthéon-Sorbonne, 11 December</span>
+{: .communication-entry}
+
+### 2019
+{: .communication-year}
+
+**SASE – Society for the Advancement of Socio-Economics**  
+<span class="communication-paper">The Illusion of the Brahmin Left</span>  
+<span class="communication-venue">New School, New York, United States, 27–29 June</span>
+{: .communication-entry}
+
+### 2018
+{: .communication-year}
+
+**Séminaire Travail en Économie Politique**  
+<span class="communication-paper">Income Inequality and Financial Development: Does the Monetary Environment Matter?</span>  
+<span class="communication-venue">Université Paris I Panthéon-Sorbonne, 13 December</span>
+{: .communication-entry}
+
+**Atelier d'économie politique**  
+<span class="communication-paper">Income Inequality and Financial Development: Does the Monetary Environment Matter?</span>  
+<span class="communication-venue">CEPN, Université Paris XIII Paris-Nord, 9 October</span>
+{: .communication-entry}
+
+**SASE – Society for the Advancement of Socio-Economics**  
+<span class="communication-paper">Income Inequality and Financial Development: Does the Monetary Environment Matter?</span>  
+<span class="communication-venue">Doshisha University, Kyoto, Japan, 23–25 June</span>
+{: .communication-entry}
+
+### 2017
+{: .communication-year}
+
+**37e Journées de l'Association d'Économie Sociale (AÉS)**  
+<span class="communication-paper">Wage Inequality and Employment Protection Legislation: Does Financial Development Matter?</span>  
+<span class="communication-venue">Université Paris VIII Vincennes-Saint-Denis, 7 September</span>
+{: .communication-entry}
+
+**SASE – Society for the Advancement of Socio-Economics**  
+<span class="communication-paper">The Political Economy of Financialisation in an Age of Growing Inequality</span>  
+<span class="communication-venue">Université Lyon II, 1 July</span>
+{: .communication-entry}
+
+**AFEP – Association Française d’Économie Politique**  
+<span class="communication-paper">The Political Economy of Financialisation in an Age of Growing Inequality</span>  
+<span class="communication-venue">Université Rennes II, 7 June</span>
+{: .communication-entry}
+
+**LERA – Labor and Employment Relations Association (ASSA/AEA)**  
+<span class="communication-paper">Labor and Financial Markets Interactions and Macroeconomic Performances. A Comparison between France and Germany</span>  
+<span class="communication-venue">Chicago, United States, 6 January</span>
+{: .communication-entry}
+
+### 2016
+{: .communication-year}
+
+**Séminaire Économie politique du changement institutionnel**  
+<span class="communication-paper">What Determines Top Income Shares? The Role of the Interactions between Financial Integration and Tax Policy</span>  
+<span class="communication-venue">Université Paris I Panthéon-Sorbonne, 16 December</span>
+{: .communication-entry}
+
+**Séminaire du LED**  
+<span class="communication-paper">What Determines Top Income Shares? The Role of the Interactions between Financial Integration and Tax Policy</span>  
+<span class="communication-venue">Université Paris VIII Vincennes Saint-Denis, 21 November</span>
+{: .communication-entry}
+
+**Séminaire « Crises and New Financial Regulations »**  
+<span class="communication-paper">Financiarisation et inégalités de revenus. Une lecture d'économie politique</span>  
+<span class="communication-venue">EconomiX, Université Paris Nanterre, 11 February</span>
+{: .communication-entry}
+
+**Séminaire « Sociologie politique de l'économie »**  
+<span class="communication-paper">Comment les marchés financiers peuvent-ils affecter les institutions du marché du travail ? Une analyse empirique sur 16 pays de l'OCDE</span>  
+<span class="communication-venue">IRISSO, Université Paris Dauphine, 18 January</span>
+{: .communication-entry}
+
+### 2015
+{: .communication-year}
+
+**Séminaire « Social Studies of Finance »**  
+<span class="communication-paper">Inégalités et finance. Une approche d'économie politique</span>  
+<span class="communication-venue">CNAM, 9 October</span>
+{: .communication-entry}
+
+**Conference on Crises and the Distribution**  
+<span class="communication-paper">The Political Economy of Easy Credit Policies</span>  
+<span class="communication-venue">Free University of Berlin, Germany, 29–30 September</span>
+{: .communication-entry}
+
+**SASE – Society for the Advancement of Socio-Economics**  
+<span class="communication-paper">How Does Finance Affect Wage Growth Across Skill Levels? Evidence from an industry-level panel of 15 OECD countries</span>  
+<span class="communication-venue">London School of Economics, London, United Kingdom, 4 July</span>
+{: .communication-entry}
+
+**Conférence « Theory of Regulation in Times of Crises »**  
+<span class="communication-paper">The Political Economy of Easy Credit Policies</span>  
+<span class="communication-venue">Université Paris Diderot, 9–12 June</span>
+{: .communication-entry}
+
+**CES – Council for European Studies**  
+<span class="communication-venue">Sciences Po Paris, France</span>
+{: .communication-entry}
+
+### 2014
+{: .communication-year}
+
+**SASE – Society for the Advancement of Socio-Economics**  
+<span class="communication-paper">Growth Performances, Top Incomes and Consumer Credit: A Political Economy Perspective</span>  
+<span class="communication-venue">Northwestern University &amp; University of Chicago, United States, 10–12 July</span>
+{: .communication-entry}
+
+**Job Market Seminar**  
+<span class="communication-paper">Do Interactions between Finance and Labor Market Institutions Affect Wage Distribution?</span>  
+<span class="communication-venue">Université d'Orléans, 4 April</span>
+{: .communication-entry}
+
+**Séminaire interne du LADYSS**  
+<span class="communication-paper">How does Finance Affect Labor Market Institutions? An Empirical Analysis in 16 OECD countries</span>  
+<span class="communication-venue">Université Paris Diderot, 12 March</span>
+{: .communication-entry}
+
+**Job Market Seminar**  
+<span class="communication-paper">Do Interactions between Finance and Labor Market Institutions Affect Wage Distribution?</span>  
+<span class="communication-venue">Université Paris Nanterre, February</span>
+{: .communication-entry}
+
+### 2013
+{: .communication-year}
+
+**EALE – European Association of Labour Economists**  
+<span class="communication-paper">Do Interactions between Finance and Labor Market Institutions Affect Wage Distribution?</span>  
+<span class="communication-venue">University of Turin, Italy, 30 September</span>
+{: .communication-entry}
+
+**AFEP / AHE / IIPPE Conference**  
+<span class="communication-paper">Do Interactions between Finance and Labor Market Institutions Affect Wage Distribution?</span>  
+<span class="communication-venue">Université Paris I Panthéon-Sorbonne, 6 July</span>
+{: .communication-entry}
+
+**SASE – Society for the Advancement of Socio-Economics**  
+<span class="communication-paper">Do Interactions between Finance and Labor Market Institutions Affect Wage Distribution?</span>  
+<span class="communication-venue">MIT, Cambridge, United States, 29 June</span>
+{: .communication-entry}
+
+**SASE – Society for the Advancement of Socio-Economics**  
+<span class="communication-paper">What Causes Labor-Market Volatility? The Role of Financial Liberalization and Welfare State Institutions</span>  
+<span class="communication-venue">University of Milan, Italy, 27 June</span>
+{: .communication-entry}
+
+**CES – Council for European Studies**  
+<span class="communication-paper">Do Interactions between Finance and Labor Market Institutions Affect Wage Distribution?</span>  
+<span class="communication-venue">University of Amsterdam, Netherlands, 25 June</span>
+{: .communication-entry}
+
+### 2012
+{: .communication-year}
+
+**Séminaire Économie des Institutions**  
+<span class="communication-paper">Do Interactions between Finance and Labor Market Institutions Affect Wage Distribution?</span>  
+<span class="communication-venue">Université Paris I Panthéon-Sorbonne, 22 November</span>
+{: .communication-entry}
+
+**Groupe de travail « Méthodes d'Études Quantitatives Appliquées » (MEQA)**  
+<span class="communication-paper">Comment utiliser les données en Time-Series-Cross-Section (TSCS) ?</span>  
+<span class="communication-venue">CES, Université Paris I Panthéon-Sorbonne, 11 July</span>
+{: .communication-entry}
+
+**AFSE – Association Française de Science Économique**  
+<span class="communication-paper">Corporate Governance Reforms and Political Partisanship: An Empirical Analysis in 16 OECD Countries</span>  
+<span class="communication-venue">Université Paris II Panthéon-Assas, 4 July</span>
+{: .communication-entry}
+
+**EPSA – European Political Science Association**  
+<span class="communication-paper">Corporate Governance Reforms and Political Partisanship: An Empirical Analysis in 16 OECD Countries</span>  
+<span class="communication-venue">Berlin, Germany, 21 June</span>
+{: .communication-entry}
+
+**Séminaire INEQUO**  
+<span class="communication-paper">Do Interactions between Finance and Labor Market Institutions Affect Wage Distribution?</span>  
+<span class="communication-venue">Université Paris I Panthéon-Sorbonne, 19 February</span>
+{: .communication-entry}
+
+**ECPR – European Consortium for Political Research**  
+<span class="communication-venue">Antwerp, Belgium</span>
+{: .communication-entry}
+
+### 2011
+{: .communication-year}
+
+**Work in Progress in Political Economy**  
+<span class="communication-paper">Political Partisanship and Financial Reforms in Advanced Countries</span>  
+<span class="communication-venue">Université Paris I Panthéon-Sorbonne, 25 October</span>
+{: .communication-entry}
+
+**Varieties of Capitalism and Science, Technology and Innovation-Led Growth Regimes Workshop**  
+<span class="communication-paper">Political Partisanship and Financial Reforms in Advanced Countries</span>  
+<span class="communication-venue">WIFO, Vienna, Austria, 26 May</span>
+{: .communication-entry}
+
+**Doctorissismes I**  
+<span class="communication-paper">Political Partisanship and Financial Reforms in Advanced Countries</span>  
+<span class="communication-venue">Université Paris I Panthéon-Sorbonne, 5 May</span>
+{: .communication-entry}
+
+**Séminaire Économie des Institutions**  
+<span class="communication-paper">Effet partisan et réformes financières dans les pays développés. Une étude empirique de 1970 à 2005</span>  
+<span class="communication-venue">Université Paris I, 31 March</span>
+{: .communication-entry}
